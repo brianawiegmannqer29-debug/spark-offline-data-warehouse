@@ -1,0 +1,5 @@
+﻿channel,view_uv,click_uv,cart_uv,order_uv,pay_uv,view_to_pay_pct
+WEB,466,275,119,78,64,13.73
+MINI_PROG,466,292,126,74,62,13.3
+LIVE,493,307,122,69,62,12.58
+APP,484,300,114,52,42,8.68

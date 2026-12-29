@@ -1,0 +1,13 @@
+﻿sku_id,sku_name,category_l1,available_qty,safety_stock,daily_sales_qty,alert_level
+5,TechNova-数码3C-005,数码3C,3,33,645,P0_CRITICAL_STOCKOUT
+6,HomeCraft-家居生活-006,家居生活,3,52,54,P0_CRITICAL_STOCKOUT
+11,HomeCraft-家居生活-011,家居生活,3,29,50,P0_CRITICAL_STOCKOUT
+8,PeakRun-运动户外-008,运动户外,4,52,61,P0_CRITICAL_STOCKOUT
+1,HomeCraft-家居生活-001,家居生活,5,63,688,P0_CRITICAL_STOCKOUT
+7,GlowLab-美妆个护-007,美妆个护,5,29,45,P0_CRITICAL_STOCKOUT
+9,FreshJoy-食品生鲜-009,食品生鲜,6,75,48,P0_CRITICAL_STOCKOUT
+10,TechNova-数码3C-010,数码3C,6,55,56,P0_CRITICAL_STOCKOUT
+2,GlowLab-美妆个护-002,美妆个护,9,36,638,P0_CRITICAL_STOCKOUT
+4,FreshJoy-食品生鲜-004,食品生鲜,11,69,742,P0_CRITICAL_STOCKOUT
+12,GlowLab-美妆个护-012,美妆个护,16,31,48,P1_LOW_STOCK_WARN
+3,PeakRun-运动户外-003,运动户外,17,77,623,P0_CRITICAL_STOCKOUT
